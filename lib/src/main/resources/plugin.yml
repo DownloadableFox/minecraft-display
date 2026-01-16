@@ -1,0 +1,12 @@
+name: MinecraftDisplay
+version: '1.0.0'
+author: DownloadableFox
+main: dev.downloadablefox.minecraftdisplay.Plugin
+description: Luda's funny Minecraft display
+api-version: '1.21.11'
+
+commands:
+  mapdisplay:
+    description: Generates a new map display
+    usage: /mapdisplay
+    permission: dev.downloadablefox.minecraftdisplay.mapdisplay
