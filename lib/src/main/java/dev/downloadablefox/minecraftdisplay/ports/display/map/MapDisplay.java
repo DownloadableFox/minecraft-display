@@ -11,11 +11,9 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.MapMeta;
 import org.bukkit.map.MapView;
 
-import dev.downloadablefox.minecraftdisplay.core.Color;
 import dev.downloadablefox.minecraftdisplay.core.Display;
 import dev.downloadablefox.minecraftdisplay.core.DisplayOptions;
 import dev.downloadablefox.minecraftdisplay.core.FrameScaler;
-import dev.downloadablefox.minecraftdisplay.core.Position;
 import net.kyori.adventure.text.Component;
 
 public class MapDisplay implements Display {
@@ -26,7 +24,7 @@ public class MapDisplay implements Display {
     private final int width;
     private final int height;
 
-    private final Color[] pixels;
+    private final int[] pixels;
 
     public MapDisplay(int columns, int rows, FrameScaler scaler) {
         this.columns = columns;
@@ -35,7 +33,7 @@ public class MapDisplay implements Display {
         this.height = rows * 128;
 
         this.options = new DisplayOptions(scaler, width, height);
-        this.pixels = new Color[width * height];
+        this.pixels = new int[width * height];
     }
 
     public void setup(World world) {
@@ -85,11 +83,15 @@ public class MapDisplay implements Display {
         }
     }
 
-    public Color getPixelForMap(int column, int row, int x, int y) {
-        int pixels_x = column * 128 + x;
-        int pixels_y = row * 128 + y;
+    public int[] getPixels() {
+        return pixels;
+    }
 
-        return this.pixels[pixels_y * width + pixels_x];
+    public int getPixelForMap(int column, int row, int x, int y) {
+        int pixel_x = column * 128 + x;
+        int pixel_y = row * 128 + y;
+
+        return pixels[pixel_y * width + pixel_x];
     }
 
     @Override
@@ -98,19 +100,14 @@ public class MapDisplay implements Display {
     }
 
     @Override
-    public void setPixel(Position position, Color color) {
-        int x = position.x();
-        int y = position.y();
-
-        this.pixels[y * width + x] = color;
+    public void setPixel(int x, int y, int color) {
+        pixels[y * width + x] = color;
     }
 
     @Override
     public void clear() {
-        for (int y = 0; y < height; y++) {
-            for (int x = 0; x < width; x++) {
-                this.pixels[y * width + x] = new Color(0.0f, 0.0f, 0.0f);
-            }
+        for (int i = 0; i < pixels.length; i++) {
+            pixels[i] = 0xFF000000;
         }
     }
 

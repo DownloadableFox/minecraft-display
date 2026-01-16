@@ -23,10 +23,8 @@ public class DisplayManager {
             
             for (int y = 0; y < options.height(); y++) {
                 for (int x = 0; x < options.width(); x++) {
-                    var position = new Position(x, y);
-                    var color = frame.get(position);
-
-                    display.setPixel(position, color);
+                    int color = frame.get(x, y);
+                    display.setPixel(x, y, color);
                 }
             }
 

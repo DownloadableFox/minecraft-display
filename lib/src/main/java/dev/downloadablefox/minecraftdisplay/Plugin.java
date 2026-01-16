@@ -21,7 +21,7 @@ public class Plugin extends JavaPlugin {
 
     private static FrameDecoder rgb24_decoder = new RGB24FrameDecoder();
     private static FrameServer frame_server = new UnixFrameServer(Path.of("/tmp/mcdisplay.sock"));
-    private static StreamSource stream_source = new StreamSource(600, 696, frame_server, rgb24_decoder);
+    private static StreamSource stream_source = new StreamSource(779, 520, frame_server, rgb24_decoder);
     public static DisplayManager display_manager = new DisplayManager(stream_source);
 
     @Override

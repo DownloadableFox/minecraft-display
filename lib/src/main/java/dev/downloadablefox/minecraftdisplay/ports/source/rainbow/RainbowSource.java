@@ -4,7 +4,7 @@ import java.time.Duration;
 import java.util.function.Consumer;
 
 import dev.downloadablefox.minecraftdisplay.Plugin;
-import dev.downloadablefox.minecraftdisplay.core.Color;
+import dev.downloadablefox.minecraftdisplay.core.ColorHelper;
 import dev.downloadablefox.minecraftdisplay.core.Frame;
 import dev.downloadablefox.minecraftdisplay.core.Source;
 
@@ -86,7 +86,7 @@ public class RainbowSource implements Source {
         hue_offset += delta_time * 0.2;
         hue_offset %= 1.0;
 
-        Color[] pixels = new Color[width * height];
+        int[] pixels = new int[width * height];
         for (int y = 0; y < height; y++) {
             for (int x = 0; x < width; x++) {
                 var hue = (float) ((x / (double) width) + (y / (double) height) + hue_offset);
@@ -100,7 +100,7 @@ public class RainbowSource implements Source {
     }
 
     // I copied this from the internet as I cannot be bothered
-    private Color HSVToRGB(float h, float s, float v) {
+    private int HSVToRGB(float h, float s, float v) {
         float r, g, b;
 
         int i = (int) (h * 6);
@@ -120,7 +120,7 @@ public class RainbowSource implements Source {
             default -> throw new IllegalStateException();
         }
 
-        return new Color(r, g, b);
+        return ColorHelper.intFromColor((int) (r * 255.0), (int) (g * 255.0), (int) (b * 255.0), 255);
     }
 
     @Override

@@ -1,6 +1,5 @@
 package dev.downloadablefox.minecraftdisplay.ports.scaler;
 
-import dev.downloadablefox.minecraftdisplay.core.Color;
 import dev.downloadablefox.minecraftdisplay.core.Frame;
 import dev.downloadablefox.minecraftdisplay.core.FrameScaler;
 
@@ -17,7 +16,7 @@ public class NearestNeighborScaler implements FrameScaler {
         float x_ratio = (float) source_width / target_width;
         float y_ratio = (float) source_height / target_height;
 
-        Color[] pixels = new Color[target_width * target_height];
+        int[] pixels = new int[target_width * target_height];
 
         for (int y = 0; y < target_height; y++) {
             int source_y = (int) (y * y_ratio);
@@ -31,5 +30,4 @@ public class NearestNeighborScaler implements FrameScaler {
 
         return new Frame(pixels, target_width, target_height);
     }
-    
 }

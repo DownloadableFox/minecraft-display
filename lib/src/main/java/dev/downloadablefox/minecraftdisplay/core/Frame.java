@@ -2,8 +2,8 @@ package dev.downloadablefox.minecraftdisplay.core;
 
 import java.util.Objects;
 
-public record Frame(Color[] pixels, int width, int height) {
-    private static final Color[] blank = { new Color(0.0f, 0.0f, 0.0f) };
+public record Frame(int[] pixels, int width, int height) {
+    private static final int[] blank = { 0xFF000000 };
 
     public Frame {
         if (width <= 0 || height <= 0) {
@@ -11,7 +11,6 @@ public record Frame(Color[] pixels, int width, int height) {
         }
 
         Objects.requireNonNull(pixels, "pixels must not be null");
-        pixels = pixels.clone();
 
         if (pixels.length != width * height) {
             throw new IllegalArgumentException(
@@ -33,11 +32,7 @@ public record Frame(Color[] pixels, int width, int height) {
         }
     }
 
-    public Color get(Position position) {
-        return get(position.x(), position.y());
-    }
-
-    public Color get(int x, int y) {
+    public int get(int x, int y) {
         validateBounds(x, y);
         return pixels[y * width + x];
     }
