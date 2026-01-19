@@ -13,4 +13,12 @@ public class ColorHelper {
     public static int intFromColor(int r, int g, int b, int a) {
         return (a << ALPHA_CHANNEL) | (r << RED_CHANNEL) | (g << GREEN_CHANNEL) | (b << BLUE_CHANNEL);
     }
+
+    public static double distance(int a, int b) {
+        var dr = colorFromInt(a, RED_CHANNEL) - colorFromInt(b, RED_CHANNEL);
+        var dg = colorFromInt(a, GREEN_CHANNEL) - colorFromInt(b, GREEN_CHANNEL);
+        var db = colorFromInt(a, BLUE_CHANNEL) - colorFromInt(b, BLUE_CHANNEL);
+
+        return Math.sqrt(dr * dr + dg * dg + db * db);
+    }
 }

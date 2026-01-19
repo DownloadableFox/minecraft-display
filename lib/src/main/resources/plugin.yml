@@ -10,3 +10,8 @@ commands:
     description: Generates a new map display
     usage: /mapdisplay
     permission: dev.downloadablefox.minecraftdisplay.mapdisplay
+
+  blockdisplay:
+    description: Generates a new block display
+    usage: /blockdisplay
+    permission: dev.downloadablefox.minecraftdisplay.blockdisplay

@@ -1,0 +1,2392 @@
+{
+  "blocks": [
+    {
+      "id": "minecraft:acacia_log",
+      "color": 4286471238
+    },
+    {
+      "id": "minecraft:acacia_planks",
+      "color": 4289223218
+    },
+    {
+      "id": "minecraft:allium",
+      "color": 4279702555
+    },
+    {
+      "id": "minecraft:amethyst_block",
+      "color": 4286931391
+    },
+    {
+      "id": "minecraft:ancient_debris",
+      "color": 4284366904
+    },
+    {
+      "id": "minecraft:andesite",
+      "color": 4287137928
+    },
+    {
+      "id": "minecraft:anvil",
+      "color": 4281874488
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "color": 4280033813
+    },
+    {
+      "id": "minecraft:bamboo_block",
+      "color": 4286942780
+    },
+    {
+      "id": "minecraft:bamboo_fence_gate_particle",
+      "color": 4291737940
+    },
+    {
+      "id": "minecraft:bamboo_fence_particle",
+      "color": 4291737940
+    },
+    {
+      "id": "minecraft:bamboo_mosaic",
+      "color": 4290685518
+    },
+    {
+      "id": "minecraft:bamboo_planks",
+      "color": 4290882896
+    },
+    {
+      "id": "minecraft:bamboo_singleleaf",
+      "color": 4278453761
+    },
+    {
+      "id": "minecraft:bamboo_stage0",
+      "color": 4279440135
+    },
+    {
+      "id": "minecraft:bamboo_stalk",
+      "color": 4284321811
+    },
+    {
+      "id": "minecraft:barrel",
+      "color": 4286011700
+    },
+    {
+      "id": "minecraft:barrel_open",
+      "color": 4284236578
+    },
+    {
+      "id": "minecraft:basalt",
+      "color": 4283190354
+    },
+    {
+      "id": "minecraft:beacon",
+      "color": 4285914327
+    },
+    {
+      "id": "minecraft:bedrock",
+      "color": 4283782485
+    },
+    {
+      "id": "minecraft:bee_nest",
+      "color": 4290351182
+    },
+    {
+      "id": "minecraft:beehive",
+      "color": 4288577356
+    },
+    {
+      "id": "minecraft:beehive_end",
+      "color": 4290024026
+    },
+    {
+      "id": "minecraft:beetroots_stage0",
+      "color": 4278388738
+    },
+    {
+      "id": "minecraft:beetroots_stage1",
+      "color": 4278652932
+    },
+    {
+      "id": "minecraft:beetroots_stage2",
+      "color": 4279708685
+    },
+    {
+      "id": "minecraft:beetroots_stage3",
+      "color": 4280953101
+    },
+    {
+      "id": "minecraft:bell",
+      "color": 4281872659
+    },
+    {
+      "id": "minecraft:big_dripleaf",
+      "color": 4281483287
+    },
+    {
+      "id": "minecraft:big_dripleaf_tip",
+      "color": 4279177991
+    },
+    {
+      "id": "minecraft:birch_log",
+      "color": 4291610028
+    },
+    {
+      "id": "minecraft:birch_planks",
+      "color": 4290817913
+    },
+    {
+      "id": "minecraft:black_concrete",
+      "color": 4278716943
+    },
+    {
+      "id": "minecraft:black_concrete_powder",
+      "color": 4279835167
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
+      "color": 4282588704
+    },
+    {
+      "id": "minecraft:black_terracotta",
+      "color": 4280620560
+    },
+    {
+      "id": "minecraft:black_wool",
+      "color": 4279506201
+    },
+    {
+      "id": "minecraft:blackstone",
+      "color": 4280951848
+    },
+    {
+      "id": "minecraft:blue_concrete",
+      "color": 4281085583
+    },
+    {
+      "id": "minecraft:blue_concrete_powder",
+      "color": 4282796454
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "color": 4281286795
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "color": 4278721308
+    },
+    {
+      "id": "minecraft:blue_terracotta",
+      "color": 4283054939
+    },
+    {
+      "id": "minecraft:blue_wool",
+      "color": 4281678237
+    },
+    {
+      "id": "minecraft:bone_block",
+      "color": 4292597953
+    },
+    {
+      "id": "minecraft:bookshelf",
+      "color": 4285881915
+    },
+    {
+      "id": "minecraft:brewing_stand",
+      "color": 4282200873
+    },
+    {
+      "id": "minecraft:brewing_stand_base",
+      "color": 4285819241
+    },
+    {
+      "id": "minecraft:bricks",
+      "color": 4288045395
+    },
+    {
+      "id": "minecraft:brown_concrete",
+      "color": 4284496671
+    },
+    {
+      "id": "minecraft:brown_concrete_powder",
+      "color": 4286403637
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "color": 4286016085
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "color": 4279504652
+    },
+    {
+      "id": "minecraft:brown_mushroom_block",
+      "color": 4287983441
+    },
+    {
+      "id": "minecraft:brown_terracotta",
+      "color": 4283249443
+    },
+    {
+      "id": "minecraft:brown_wool",
+      "color": 4285679400
+    },
+    {
+      "id": "minecraft:budding_amethyst",
+      "color": 4286865594
+    },
+    {
+      "id": "minecraft:bush",
+      "color": 4282071867
+    },
+    {
+      "id": "minecraft:cactus",
+      "color": 4283724334
+    },
+    {
+      "id": "minecraft:cake",
+      "color": 4286471760
+    },
+    {
+      "id": "minecraft:cake_inner",
+      "color": 4282000666
+    },
+    {
+      "id": "minecraft:calcite",
+      "color": 4292862172
+    },
+    {
+      "id": "minecraft:calibrated_sculk_sensor_amethyst",
+      "color": 4281411640
+    },
+    {
+      "id": "minecraft:calibrated_sculk_sensor_input",
+      "color": 4280099378
+    },
+    {
+      "id": "minecraft:carrots_stage0",
+      "color": 4278322946
+    },
+    {
+      "id": "minecraft:carrots_stage1",
+      "color": 4278719238
+    },
+    {
+      "id": "minecraft:carrots_stage2",
+      "color": 4279378956
+    },
+    {
+      "id": "minecraft:carrots_stage3",
+      "color": 4280497424
+    },
+    {
+      "id": "minecraft:cartography_table",
+      "color": 4284962627
+    },
+    {
+      "id": "minecraft:cartography_table_side1",
+      "color": 4282790434
+    },
+    {
+      "id": "minecraft:cartography_table_side2",
+      "color": 4283514154
+    },
+    {
+      "id": "minecraft:cartography_table_side3",
+      "color": 4282592020
+    },
+    {
+      "id": "minecraft:carved_pumpkin",
+      "color": 4288042001
+    },
+    {
+      "id": "minecraft:cauldron",
+      "color": 4281084716
+    },
+    {
+      "id": "minecraft:cauldron_inner",
+      "color": 4281413941
+    },
+    {
+      "id": "minecraft:chain",
+      "color": 4278914064
+    },
+    {
+      "id": "minecraft:chain_command_block",
+      "color": 4286816659
+    },
+    {
+      "id": "minecraft:chain_command_block_conditional",
+      "color": 4286685587
+    },
+    {
+      "id": "minecraft:cherry_log",
+      "color": 4286076762
+    },
+    {
+      "id": "minecraft:cherry_planks",
+      "color": 4293046956
+    },
+    {
+      "id": "minecraft:chipped_anvil",
+      "color": 4281150765
+    },
+    {
+      "id": "minecraft:chiseled_bookshelf",
+      "color": 4289760855
+    },
+    {
+      "id": "minecraft:chiseled_bookshelf_empty",
+      "color": 4284106281
+    },
+    {
+      "id": "minecraft:chiseled_bookshelf_occupied",
+      "color": 4286144069
+    },
+    {
+      "id": "minecraft:chiseled_copper",
+      "color": 4290274377
+    },
+    {
+      "id": "minecraft:chiseled_deepslate",
+      "color": 4281742902
+    },
+    {
+      "id": "minecraft:chiseled_nether_bricks",
+      "color": 4281144859
+    },
+    {
+      "id": "minecraft:chiseled_polished_blackstone",
+      "color": 4281675832
+    },
+    {
+      "id": "minecraft:chiseled_quartz_block",
+      "color": 4293386970
+    },
+    {
+      "id": "minecraft:chiseled_red_sandstone",
+      "color": 4290207771
+    },
+    {
+      "id": "minecraft:chiseled_resin_bricks",
+      "color": 4291318808
+    },
+    {
+      "id": "minecraft:chiseled_sandstone",
+      "color": 4292397723
+    },
+    {
+      "id": "minecraft:chiseled_stone_bricks",
+      "color": 4286019191
+    },
+    {
+      "id": "minecraft:chiseled_tuff",
+      "color": 4284178520
+    },
+    {
+      "id": "minecraft:chiseled_tuff_bricks",
+      "color": 4285033572
+    },
+    {
+      "id": "minecraft:chorus_flower_dead",
+      "color": 4284497246
+    },
+    {
+      "id": "minecraft:clay",
+      "color": 4288718515
+    },
+    {
+      "id": "minecraft:closed_eyeblossom",
+      "color": 4279571219
+    },
+    {
+      "id": "minecraft:coal_block",
+      "color": 4279242511
+    },
+    {
+      "id": "minecraft:coal_ore",
+      "color": 4285098345
+    },
+    {
+      "id": "minecraft:coarse_dirt",
+      "color": 4286010683
+    },
+    {
+      "id": "minecraft:cobbled_deepslate",
+      "color": 4283256144
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "color": 4286545791
+    },
+    {
+      "id": "minecraft:cobweb",
+      "color": 4284309344
+    },
+    {
+      "id": "minecraft:cocoa_stage0",
+      "color": 4279769099
+    },
+    {
+      "id": "minecraft:cocoa_stage1",
+      "color": 4281476627
+    },
+    {
+      "id": "minecraft:cocoa_stage2",
+      "color": 4283970583
+    },
+    {
+      "id": "minecraft:command_block",
+      "color": 4289824107
+    },
+    {
+      "id": "minecraft:command_block_conditional",
+      "color": 4289889641
+    },
+    {
+      "id": "minecraft:composter",
+      "color": 4287786316
+    },
+    {
+      "id": "minecraft:composter_compost",
+      "color": 4288778876
+    },
+    {
+      "id": "minecraft:composter_ready",
+      "color": 4289831823
+    },
+    {
+      "id": "minecraft:conduit",
+      "color": 4291411631
+    },
+    {
+      "id": "minecraft:copper_block",
+      "color": 4290800463
+    },
+    {
+      "id": "minecraft:copper_bulb",
+      "color": 4288435769
+    },
+    {
+      "id": "minecraft:copper_bulb_lit",
+      "color": 4292318826
+    },
+    {
+      "id": "minecraft:copper_bulb_lit_powered",
+      "color": 4292384106
+    },
+    {
+      "id": "minecraft:copper_bulb_powered",
+      "color": 4288435769
+    },
+    {
+      "id": "minecraft:copper_grate",
+      "color": 4286991159
+    },
+    {
+      "id": "minecraft:copper_ore",
+      "color": 4286348664
+    },
+    {
+      "id": "minecraft:cornflower",
+      "color": 4293389552
+    },
+    {
+      "id": "minecraft:cracked_deepslate_bricks",
+      "color": 4282400833
+    },
+    {
+      "id": "minecraft:cracked_deepslate_tiles",
+      "color": 4281611316
+    },
+    {
+      "id": "minecraft:cracked_nether_bricks",
+      "color": 4280816663
+    },
+    {
+      "id": "minecraft:cracked_polished_blackstone_bricks",
+      "color": 4281083179
+    },
+    {
+      "id": "minecraft:cracked_stone_bricks",
+      "color": 4285953398
+    },
+    {
+      "id": "minecraft:crafter",
+      "color": 4284438616
+    },
+    {
+      "id": "minecraft:crafter_crafting",
+      "color": 4287325284
+    },
+    {
+      "id": "minecraft:crafter_east",
+      "color": 4286542429
+    },
+    {
+      "id": "minecraft:crafter_east_crafting",
+      "color": 4286607965
+    },
+    {
+      "id": "minecraft:crafter_east_triggered",
+      "color": 4286607965
+    },
+    {
+      "id": "minecraft:crafter_north",
+      "color": 4285623396
+    },
+    {
+      "id": "minecraft:crafter_north_crafting",
+      "color": 4284964690
+    },
+    {
+      "id": "minecraft:crafter_south",
+      "color": 4286279776
+    },
+    {
+      "id": "minecraft:crafter_south_triggered",
+      "color": 4286476384
+    },
+    {
+      "id": "minecraft:crafter_triggered",
+      "color": 4285686371
+    },
+    {
+      "id": "minecraft:crafter_west",
+      "color": 4286608222
+    },
+    {
+      "id": "minecraft:crafter_west_crafting",
+      "color": 4286739294
+    },
+    {
+      "id": "minecraft:crafter_west_triggered",
+      "color": 4286739294
+    },
+    {
+      "id": "minecraft:crafting_table",
+      "color": 4286405946
+    },
+    {
+      "id": "minecraft:creaking_heart",
+      "color": 4283318330
+    },
+    {
+      "id": "minecraft:creaking_heart_awake",
+      "color": 4288107566
+    },
+    {
+      "id": "minecraft:creaking_heart_dormant",
+      "color": 4284891438
+    },
+    {
+      "id": "minecraft:crimson_fungus",
+      "color": 4280355334
+    },
+    {
+      "id": "minecraft:crimson_nylium",
+      "color": 4285930524
+    },
+    {
+      "id": "minecraft:crimson_planks",
+      "color": 4284821574
+    },
+    {
+      "id": "minecraft:crimson_roots",
+      "color": 4281074190
+    },
+    {
+      "id": "minecraft:crimson_roots_pot",
+      "color": 4280222218
+    },
+    {
+      "id": "minecraft:crying_obsidian",
+      "color": 4280289852
+    },
+    {
+      "id": "minecraft:cut_copper",
+      "color": 4290734672
+    },
+    {
+      "id": "minecraft:cut_red_sandstone",
+      "color": 4290602271
+    },
+    {
+      "id": "minecraft:cut_sandstone",
+      "color": 4292464287
+    },
+    {
+      "id": "minecraft:cyan_concrete",
+      "color": 4279596936
+    },
+    {
+      "id": "minecraft:cyan_concrete_powder",
+      "color": 4280587165
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "color": 4281628285
+    },
+    {
+      "id": "minecraft:cyan_terracotta",
+      "color": 4283849563
+    },
+    {
+      "id": "minecraft:cyan_wool",
+      "color": 4279601553
+    },
+    {
+      "id": "minecraft:damaged_anvil",
+      "color": 4281150765
+    },
+    {
+      "id": "minecraft:dandelion",
+      "color": 4279375109
+    },
+    {
+      "id": "minecraft:dark_oak_log",
+      "color": 4282396184
+    },
+    {
+      "id": "minecraft:dark_oak_planks",
+      "color": 4282526484
+    },
+    {
+      "id": "minecraft:dark_prismarine",
+      "color": 4281555787
+    },
+    {
+      "id": "minecraft:daylight_detector_inverted",
+      "color": 4285164912
+    },
+    {
+      "id": "minecraft:debug",
+      "color": 4286944408
+    },
+    {
+      "id": "minecraft:debug2",
+      "color": 4286281589
+    },
+    {
+      "id": "minecraft:deepslate",
+      "color": 4283716694
+    },
+    {
+      "id": "minecraft:deepslate_bricks",
+      "color": 4282795591
+    },
+    {
+      "id": "minecraft:deepslate_coal_ore",
+      "color": 4283058764
+    },
+    {
+      "id": "minecraft:deepslate_copper_ore",
+      "color": 4284243289
+    },
+    {
+      "id": "minecraft:deepslate_diamond_ore",
+      "color": 4283656810
+    },
+    {
+      "id": "minecraft:deepslate_emerald_ore",
+      "color": 4283328599
+    },
+    {
+      "id": "minecraft:deepslate_gold_ore",
+      "color": 4285752910
+    },
+    {
+      "id": "minecraft:deepslate_iron_ore",
+      "color": 4285162334
+    },
+    {
+      "id": "minecraft:deepslate_lapis_ore",
+      "color": 4283390579
+    },
+    {
+      "id": "minecraft:deepslate_redstone_ore",
+      "color": 4285024586
+    },
+    {
+      "id": "minecraft:deepslate_tiles",
+      "color": 4281742903
+    },
+    {
+      "id": "minecraft:destroy_stage_0",
+      "color": 4294769916
+    },
+    {
+      "id": "minecraft:destroy_stage_1",
+      "color": 4294506744
+    },
+    {
+      "id": "minecraft:destroy_stage_2",
+      "color": 4294177779
+    },
+    {
+      "id": "minecraft:destroy_stage_3",
+      "color": 4293848814
+    },
+    {
+      "id": "minecraft:destroy_stage_4",
+      "color": 4293322470
+    },
+    {
+      "id": "minecraft:destroy_stage_5",
+      "color": 4292796126
+    },
+    {
+      "id": "minecraft:destroy_stage_6",
+      "color": 4292138196
+    },
+    {
+      "id": "minecraft:destroy_stage_7",
+      "color": 4291019715
+    },
+    {
+      "id": "minecraft:destroy_stage_8",
+      "color": 4289835441
+    },
+    {
+      "id": "minecraft:destroy_stage_9",
+      "color": 4289177511
+    },
+    {
+      "id": "minecraft:diamond_block",
+      "color": 4284673508
+    },
+    {
+      "id": "minecraft:diamond_ore",
+      "color": 4286156172
+    },
+    {
+      "id": "minecraft:diorite",
+      "color": 4290559164
+    },
+    {
+      "id": "minecraft:dirt",
+      "color": 4286996547
+    },
+    {
+      "id": "minecraft:dispenser",
+      "color": 4286216569
+    },
+    {
+      "id": "minecraft:dispenser_vertical",
+      "color": 4284637537
+    },
+    {
+      "id": "minecraft:dragon_egg",
+      "color": 4278978831
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0",
+      "color": 4288187532
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0_east",
+      "color": 4288581776
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0_north",
+      "color": 4288581519
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0_south",
+      "color": 4288647569
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0_tentacles",
+      "color": 4286018676
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_0_west",
+      "color": 4288844691
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1",
+      "color": 4289504420
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1_east",
+      "color": 4289898664
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1_north",
+      "color": 4289898407
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1_south",
+      "color": 4289832614
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1_tentacles",
+      "color": 4287729294
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_1_west",
+      "color": 4290161322
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2",
+      "color": 4290952380
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2_east",
+      "color": 4291281088
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2_north",
+      "color": 4291215295
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2_south",
+      "color": 4291149502
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2_tentacles",
+      "color": 4289439912
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_2_west",
+      "color": 4291478210
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3",
+      "color": 4293848300
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3_east",
+      "color": 4294045936
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3_north",
+      "color": 4293848814
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3_south",
+      "color": 4293914350
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3_tentacles",
+      "color": 4292861405
+    },
+    {
+      "id": "minecraft:dried_ghast_hydration_3_west",
+      "color": 4294177522
+    },
+    {
+      "id": "minecraft:dripstone_block",
+      "color": 4286999388
+    },
+    {
+      "id": "minecraft:dropper",
+      "color": 4286216569
+    },
+    {
+      "id": "minecraft:dropper_vertical",
+      "color": 4284571744
+    },
+    {
+      "id": "minecraft:emerald_block",
+      "color": 4280994647
+    },
+    {
+      "id": "minecraft:emerald_ore",
+      "color": 4285302899
+    },
+    {
+      "id": "minecraft:enchanting_table",
+      "color": 4282132530
+    },
+    {
+      "id": "minecraft:end_portal_frame",
+      "color": 4285169250
+    },
+    {
+      "id": "minecraft:end_portal_frame_eye",
+      "color": 4279048727
+    },
+    {
+      "id": "minecraft:end_rod",
+      "color": 4281281578
+    },
+    {
+      "id": "minecraft:end_stone",
+      "color": 4292599454
+    },
+    {
+      "id": "minecraft:end_stone_bricks",
+      "color": 4292534434
+    },
+    {
+      "id": "minecraft:exposed_chiseled_copper",
+      "color": 4288313188
+    },
+    {
+      "id": "minecraft:exposed_copper",
+      "color": 4288773479
+    },
+    {
+      "id": "minecraft:exposed_copper_bulb",
+      "color": 4287064921
+    },
+    {
+      "id": "minecraft:exposed_copper_bulb_lit",
+      "color": 4290941284
+    },
+    {
+      "id": "minecraft:exposed_copper_bulb_lit_powered",
+      "color": 4291006563
+    },
+    {
+      "id": "minecraft:exposed_copper_bulb_powered",
+      "color": 4287130201
+    },
+    {
+      "id": "minecraft:exposed_copper_grate",
+      "color": 4285618249
+    },
+    {
+      "id": "minecraft:exposed_cut_copper",
+      "color": 4288313701
+    },
+    {
+      "id": "minecraft:farmland",
+      "color": 4287587910
+    },
+    {
+      "id": "minecraft:farmland_moist",
+      "color": 4283509775
+    },
+    {
+      "id": "minecraft:fern",
+      "color": 4281019179
+    },
+    {
+      "id": "minecraft:fire_0",
+      "color": 4285811741
+    },
+    {
+      "id": "minecraft:fire_1",
+      "color": 4286140188
+    },
+    {
+      "id": "minecraft:firefly_bush_emissive",
+      "color": 4278321665
+    },
+    {
+      "id": "minecraft:fletching_table",
+      "color": 4290488188
+    },
+    {
+      "id": "minecraft:flower_pot",
+      "color": 4279766282
+    },
+    {
+      "id": "minecraft:frogspawn",
+      "color": 4280426011
+    },
+    {
+      "id": "minecraft:furnace",
+      "color": 4285426791
+    },
+    {
+      "id": "minecraft:gilded_blackstone",
+      "color": 4281805350
+    },
+    {
+      "id": "minecraft:glow_item_frame",
+      "color": 4287915840
+    },
+    {
+      "id": "minecraft:glow_lichen",
+      "color": 4281218353
+    },
+    {
+      "id": "minecraft:glowstone",
+      "color": 4289430356
+    },
+    {
+      "id": "minecraft:gold_block",
+      "color": 4294365245
+    },
+    {
+      "id": "minecraft:gold_ore",
+      "color": 4287726954
+    },
+    {
+      "id": "minecraft:granite",
+      "color": 4287981397
+    },
+    {
+      "id": "minecraft:grass_block",
+      "color": 4287135594
+    },
+    {
+      "id": "minecraft:grass_block_overlay",
+      "color": 4279966491
+    },
+    {
+      "id": "minecraft:grass_block_snow",
+      "color": 4289304453
+    },
+    {
+      "id": "minecraft:gravel",
+      "color": 4286807934
+    },
+    {
+      "id": "minecraft:gray_concrete",
+      "color": 4281743677
+    },
+    {
+      "id": "minecraft:gray_concrete_powder",
+      "color": 4283191636
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "color": 4283652701
+    },
+    {
+      "id": "minecraft:gray_terracotta",
+      "color": 4281936419
+    },
+    {
+      "id": "minecraft:gray_wool",
+      "color": 4282270791
+    },
+    {
+      "id": "minecraft:green_concrete",
+      "color": 4282997540
+    },
+    {
+      "id": "minecraft:green_concrete_powder",
+      "color": 4284577580
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "color": 4285894211
+    },
+    {
+      "id": "minecraft:green_terracotta",
+      "color": 4283192106
+    },
+    {
+      "id": "minecraft:green_wool",
+      "color": 4283723035
+    },
+    {
+      "id": "minecraft:grindstone",
+      "color": 4283321934
+    },
+    {
+      "id": "minecraft:grindstone_pivot",
+      "color": 4279306756
+    },
+    {
+      "id": "minecraft:grindstone_round",
+      "color": 4281677109
+    },
+    {
+      "id": "minecraft:hanging_roots",
+      "color": 4281278746
+    },
+    {
+      "id": "minecraft:hay_block",
+      "color": 4289104409
+    },
+    {
+      "id": "minecraft:heavy_core",
+      "color": 4282204230
+    },
+    {
+      "id": "minecraft:hopper",
+      "color": 4281216302
+    },
+    {
+      "id": "minecraft:hopper_inside",
+      "color": 4281413941
+    },
+    {
+      "id": "minecraft:hopper_outside",
+      "color": 4282532164
+    },
+    {
+      "id": "minecraft:iron_bars",
+      "color": 4282269501
+    },
+    {
+      "id": "minecraft:iron_block",
+      "color": 4292664540
+    },
+    {
+      "id": "minecraft:iron_ore",
+      "color": 4287136122
+    },
+    {
+      "id": "minecraft:item_frame",
+      "color": 4285809450
+    },
+    {
+      "id": "minecraft:jigsaw",
+      "color": 4282069564
+    },
+    {
+      "id": "minecraft:jigsaw_lock",
+      "color": 4281148975
+    },
+    {
+      "id": "minecraft:jukebox",
+      "color": 4284103980
+    },
+    {
+      "id": "minecraft:jungle_log",
+      "color": 4285880368
+    },
+    {
+      "id": "minecraft:jungle_planks",
+      "color": 4288705360
+    },
+    {
+      "id": "minecraft:ladder",
+      "color": 4282791454
+    },
+    {
+      "id": "minecraft:lapis_block",
+      "color": 4280173452
+    },
+    {
+      "id": "minecraft:lapis_ore",
+      "color": 4285232525
+    },
+    {
+      "id": "minecraft:large_fern",
+      "color": 4285427310
+    },
+    {
+      "id": "minecraft:leaf_litter",
+      "color": 4283321934
+    },
+    {
+      "id": "minecraft:lectern",
+      "color": 4288116293
+    },
+    {
+      "id": "minecraft:lectern_base",
+      "color": 4288837706
+    },
+    {
+      "id": "minecraft:lectern_sides",
+      "color": 4287984963
+    },
+    {
+      "id": "minecraft:lever",
+      "color": 4278716165
+    },
+    {
+      "id": "minecraft:light_blue_concrete",
+      "color": 4280519110
+    },
+    {
+      "id": "minecraft:light_blue_concrete_powder",
+      "color": 4283086037
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "color": 4284392656
+    },
+    {
+      "id": "minecraft:light_blue_terracotta",
+      "color": 4285623433
+    },
+    {
+      "id": "minecraft:light_blue_wool",
+      "color": 4282036185
+    },
+    {
+      "id": "minecraft:light_gray_concrete",
+      "color": 4286414195
+    },
+    {
+      "id": "minecraft:light_gray_concrete_powder",
+      "color": 4288322196
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "color": 4287669927
+    },
+    {
+      "id": "minecraft:light_gray_terracotta",
+      "color": 4287064673
+    },
+    {
+      "id": "minecraft:light_gray_wool",
+      "color": 4287532678
+    },
+    {
+      "id": "minecraft:lightning_rod",
+      "color": 4287531142
+    },
+    {
+      "id": "minecraft:lilac",
+      "color": 4281215020
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "color": 4279837459
+    },
+    {
+      "id": "minecraft:lime_concrete",
+      "color": 4284393496
+    },
+    {
+      "id": "minecraft:lime_concrete_powder",
+      "color": 4286430505
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "color": 4288857399
+    },
+    {
+      "id": "minecraft:lime_terracotta",
+      "color": 4284970292
+    },
+    {
+      "id": "minecraft:lime_wool",
+      "color": 4285577497
+    },
+    {
+      "id": "minecraft:lodestone",
+      "color": 4286940810
+    },
+    {
+      "id": "minecraft:loom",
+      "color": 4286604358
+    },
+    {
+      "id": "minecraft:magenta_concrete",
+      "color": 4289278111
+    },
+    {
+      "id": "minecraft:magenta_concrete_powder",
+      "color": 4290794424
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "color": 4291847359
+    },
+    {
+      "id": "minecraft:magenta_terracotta",
+      "color": 4287977580
+    },
+    {
+      "id": "minecraft:magenta_wool",
+      "color": 4290593971
+    },
+    {
+      "id": "minecraft:magma",
+      "color": 4287512351
+    },
+    {
+      "id": "minecraft:mangrove_log",
+      "color": 4284234026
+    },
+    {
+      "id": "minecraft:mangrove_planks",
+      "color": 4285871664
+    },
+    {
+      "id": "minecraft:mangrove_propagule",
+      "color": 4278982154
+    },
+    {
+      "id": "minecraft:mangrove_propagule_hanging",
+      "color": 4279639054
+    },
+    {
+      "id": "minecraft:mangrove_roots",
+      "color": 4281213976
+    },
+    {
+      "id": "minecraft:melon",
+      "color": 4285567262
+    },
+    {
+      "id": "minecraft:moss_block",
+      "color": 4284050733
+    },
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "color": 4285429342
+    },
+    {
+      "id": "minecraft:mossy_stone_bricks",
+      "color": 4285757801
+    },
+    {
+      "id": "minecraft:mud",
+      "color": 4282136892
+    },
+    {
+      "id": "minecraft:mud_bricks",
+      "color": 4287194959
+    },
+    {
+      "id": "minecraft:muddy_mangrove_roots",
+      "color": 4282726958
+    },
+    {
+      "id": "minecraft:mushroom_block_inside",
+      "color": 4291406456
+    },
+    {
+      "id": "minecraft:mycelium",
+      "color": 4285553750
+    },
+    {
+      "id": "minecraft:nether_bricks",
+      "color": 4281079066
+    },
+    {
+      "id": "minecraft:nether_gold_ore",
+      "color": 4285740586
+    },
+    {
+      "id": "minecraft:nether_quartz_ore",
+      "color": 4285874494
+    },
+    {
+      "id": "minecraft:nether_sprouts",
+      "color": 4278325776
+    },
+    {
+      "id": "minecraft:nether_wart_block",
+      "color": 4285661698
+    },
+    {
+      "id": "minecraft:nether_wart_stage0",
+      "color": 4279501571
+    },
+    {
+      "id": "minecraft:nether_wart_stage1",
+      "color": 4281665288
+    },
+    {
+      "id": "minecraft:nether_wart_stage2",
+      "color": 4282714891
+    },
+    {
+      "id": "minecraft:netherite_block",
+      "color": 4282531135
+    },
+    {
+      "id": "minecraft:netherrack",
+      "color": 4284556838
+    },
+    {
+      "id": "minecraft:note_block",
+      "color": 4283972136
+    },
+    {
+      "id": "minecraft:oak_log",
+      "color": 4286736190
+    },
+    {
+      "id": "minecraft:oak_planks",
+      "color": 4288840270
+    },
+    {
+      "id": "minecraft:observer",
+      "color": 4283715921
+    },
+    {
+      "id": "minecraft:obsidian",
+      "color": 4279175704
+    },
+    {
+      "id": "minecraft:ochre_froglight",
+      "color": 4294504386
+    },
+    {
+      "id": "minecraft:open_eyeblossom",
+      "color": 4280031770
+    },
+    {
+      "id": "minecraft:open_eyeblossom_emissive",
+      "color": 4278387200
+    },
+    {
+      "id": "minecraft:orange_concrete",
+      "color": 4292894976
+    },
+    {
+      "id": "minecraft:orange_concrete_powder",
+      "color": 4293100319
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "color": 4288320347
+    },
+    {
+      "id": "minecraft:orange_terracotta",
+      "color": 4288762661
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "color": 4279113220
+    },
+    {
+      "id": "minecraft:orange_wool",
+      "color": 4293948947
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "color": 4280494108
+    },
+    {
+      "id": "minecraft:oxidized_chiseled_copper",
+      "color": 4283670916
+    },
+    {
+      "id": "minecraft:oxidized_copper",
+      "color": 4283605636
+    },
+    {
+      "id": "minecraft:oxidized_copper_bulb",
+      "color": 4282811501
+    },
+    {
+      "id": "minecraft:oxidized_copper_bulb_lit",
+      "color": 4287011432
+    },
+    {
+      "id": "minecraft:oxidized_copper_bulb_lit_powered",
+      "color": 4287141990
+    },
+    {
+      "id": "minecraft:oxidized_copper_bulb_powered",
+      "color": 4282942060
+    },
+    {
+      "id": "minecraft:oxidized_copper_grate",
+      "color": 4281954395
+    },
+    {
+      "id": "minecraft:oxidized_cut_copper",
+      "color": 4283406718
+    },
+    {
+      "id": "minecraft:packed_mud",
+      "color": 4287523407
+    },
+    {
+      "id": "minecraft:pale_hanging_moss",
+      "color": 4281282862
+    },
+    {
+      "id": "minecraft:pale_hanging_moss_tip",
+      "color": 4280361504
+    },
+    {
+      "id": "minecraft:pale_moss_block",
+      "color": 4285165672
+    },
+    {
+      "id": "minecraft:pale_moss_carpet_small",
+      "color": 4279572245
+    },
+    {
+      "id": "minecraft:pale_moss_carpet_tall",
+      "color": 4281677877
+    },
+    {
+      "id": "minecraft:pale_oak_log",
+      "color": 4287530371
+    },
+    {
+      "id": "minecraft:pale_oak_planks",
+      "color": 4293122520
+    },
+    {
+      "id": "minecraft:pearlescent_froglight",
+      "color": 4293978346
+    },
+    {
+      "id": "minecraft:peony",
+      "color": 4281546295
+    },
+    {
+      "id": "minecraft:pink_concrete",
+      "color": 4292175246
+    },
+    {
+      "id": "minecraft:pink_concrete_powder",
+      "color": 4293171637
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "color": 4293630645
+    },
+    {
+      "id": "minecraft:pink_petals",
+      "color": 4284696663
+    },
+    {
+      "id": "minecraft:pink_terracotta",
+      "color": 4288761422
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "color": 4279179532
+    },
+    {
+      "id": "minecraft:pink_wool",
+      "color": 4293758380
+    },
+    {
+      "id": "minecraft:piston",
+      "color": 4286082396
+    },
+    {
+      "id": "minecraft:piston_inner",
+      "color": 4284572001
+    },
+    {
+      "id": "minecraft:piston_sticky",
+      "color": 4286223707
+    },
+    {
+      "id": "minecraft:podzol",
+      "color": 4285156136
+    },
+    {
+      "id": "minecraft:pointed_dripstone_down_base",
+      "color": 4285815888
+    },
+    {
+      "id": "minecraft:pointed_dripstone_down_frustum",
+      "color": 4283646521
+    },
+    {
+      "id": "minecraft:pointed_dripstone_down_middle",
+      "color": 4284369729
+    },
+    {
+      "id": "minecraft:pointed_dripstone_down_tip",
+      "color": 4280030739
+    },
+    {
+      "id": "minecraft:pointed_dripstone_down_tip_merge",
+      "color": 4281214240
+    },
+    {
+      "id": "minecraft:pointed_dripstone_up_base",
+      "color": 4285815888
+    },
+    {
+      "id": "minecraft:pointed_dripstone_up_frustum",
+      "color": 4283646521
+    },
+    {
+      "id": "minecraft:pointed_dripstone_up_middle",
+      "color": 4284369729
+    },
+    {
+      "id": "minecraft:pointed_dripstone_up_tip",
+      "color": 4280030739
+    },
+    {
+      "id": "minecraft:pointed_dripstone_up_tip_merge",
+      "color": 4281214240
+    },
+    {
+      "id": "minecraft:polished_andesite",
+      "color": 4286875269
+    },
+    {
+      "id": "minecraft:polished_basalt",
+      "color": 4284374368
+    },
+    {
+      "id": "minecraft:polished_blackstone",
+      "color": 4281675832
+    },
+    {
+      "id": "minecraft:polished_blackstone_bricks",
+      "color": 4281346609
+    },
+    {
+      "id": "minecraft:polished_deepslate",
+      "color": 4282927177
+    },
+    {
+      "id": "minecraft:polished_diorite",
+      "color": 4290822594
+    },
+    {
+      "id": "minecraft:polished_granite",
+      "color": 4288309849
+    },
+    {
+      "id": "minecraft:polished_tuff",
+      "color": 4284573795
+    },
+    {
+      "id": "minecraft:poppy",
+      "color": 4279306245
+    },
+    {
+      "id": "minecraft:potatoes_stage0",
+      "color": 4278388482
+    },
+    {
+      "id": "minecraft:potatoes_stage1",
+      "color": 4278586628
+    },
+    {
+      "id": "minecraft:potatoes_stage2",
+      "color": 4279178760
+    },
+    {
+      "id": "minecraft:potatoes_stage3",
+      "color": 4279904782
+    },
+    {
+      "id": "minecraft:powder_snow",
+      "color": 4294508029
+    },
+    {
+      "id": "minecraft:prismarine",
+      "color": 4284718231
+    },
+    {
+      "id": "minecraft:prismarine_bricks",
+      "color": 4284722078
+    },
+    {
+      "id": "minecraft:pumpkin",
+      "color": 4291064856
+    },
+    {
+      "id": "minecraft:purple_concrete",
+      "color": 4284751772
+    },
+    {
+      "id": "minecraft:purple_concrete_powder",
+      "color": 4286789553
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "color": 4285345688
+    },
+    {
+      "id": "minecraft:purple_terracotta",
+      "color": 4285941334
+    },
+    {
+      "id": "minecraft:purple_wool",
+      "color": 4286130860
+    },
+    {
+      "id": "minecraft:purpur_block",
+      "color": 4289297833
+    },
+    {
+      "id": "minecraft:purpur_pillar",
+      "color": 4289429675
+    },
+    {
+      "id": "minecraft:quartz_block",
+      "color": 4293649886
+    },
+    {
+      "id": "minecraft:quartz_bricks",
+      "color": 4293584349
+    },
+    {
+      "id": "minecraft:quartz_pillar",
+      "color": 4293650143
+    },
+    {
+      "id": "minecraft:rail",
+      "color": 4282793521
+    },
+    {
+      "id": "minecraft:rail_corner",
+      "color": 4281741349
+    },
+    {
+      "id": "minecraft:raw_copper_block",
+      "color": 4288309583
+    },
+    {
+      "id": "minecraft:raw_gold_block",
+      "color": 4292716846
+    },
+    {
+      "id": "minecraft:raw_iron_block",
+      "color": 4289103723
+    },
+    {
+      "id": "minecraft:red_concrete",
+      "color": 4287504416
+    },
+    {
+      "id": "minecraft:red_concrete_powder",
+      "color": 4289214002
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "color": 4290067253
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "color": 4279961864
+    },
+    {
+      "id": "minecraft:red_mushroom_block",
+      "color": 4291309101
+    },
+    {
+      "id": "minecraft:red_nether_bricks",
+      "color": 4282713865
+    },
+    {
+      "id": "minecraft:red_sand",
+      "color": 4290668065
+    },
+    {
+      "id": "minecraft:red_sandstone",
+      "color": 4290273821
+    },
+    {
+      "id": "minecraft:red_terracotta",
+      "color": 4287577390
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "color": 4279310342
+    },
+    {
+      "id": "minecraft:red_wool",
+      "color": 4288685858
+    },
+    {
+      "id": "minecraft:redstone_block",
+      "color": 4289665029
+    },
+    {
+      "id": "minecraft:redstone_dust_dot",
+      "color": 4279966491
+    },
+    {
+      "id": "minecraft:redstone_dust_line0",
+      "color": 4279374354
+    },
+    {
+      "id": "minecraft:redstone_dust_line1",
+      "color": 4279505940
+    },
+    {
+      "id": "minecraft:redstone_dust_overlay",
+      "color": 4278190080
+    },
+    {
+      "id": "minecraft:redstone_lamp",
+      "color": 4285943341
+    },
+    {
+      "id": "minecraft:redstone_ore",
+      "color": 4287393133
+    },
+    {
+      "id": "minecraft:reinforced_deepslate",
+      "color": 4283915094
+    },
+    {
+      "id": "minecraft:repeating_command_block",
+      "color": 4286607019
+    },
+    {
+      "id": "minecraft:repeating_command_block_conditional",
+      "color": 4286541227
+    },
+    {
+      "id": "minecraft:resin_block",
+      "color": 4292436761
+    },
+    {
+      "id": "minecraft:resin_bricks",
+      "color": 4291647512
+    },
+    {
+      "id": "minecraft:resin_clump",
+      "color": 4279766018
+    },
+    {
+      "id": "minecraft:respawn_anchor",
+      "color": 4281274967
+    },
+    {
+      "id": "minecraft:respawn_anchor_side0",
+      "color": 4280751934
+    },
+    {
+      "id": "minecraft:respawn_anchor_side1",
+      "color": 4280949312
+    },
+    {
+      "id": "minecraft:respawn_anchor_side2",
+      "color": 4281080897
+    },
+    {
+      "id": "minecraft:respawn_anchor_side3",
+      "color": 4281278018
+    },
+    {
+      "id": "minecraft:respawn_anchor_side4",
+      "color": 4281409604
+    },
+    {
+      "id": "minecraft:rooted_dirt",
+      "color": 4287653708
+    },
+    {
+      "id": "minecraft:sand",
+      "color": 4292595619
+    },
+    {
+      "id": "minecraft:sandstone",
+      "color": 4292529824
+    },
+    {
+      "id": "minecraft:scaffolding",
+      "color": 4286146359
+    },
+    {
+      "id": "minecraft:sculk",
+      "color": 4278983972
+    },
+    {
+      "id": "minecraft:sculk_catalyst",
+      "color": 4282142287
+    },
+    {
+      "id": "minecraft:sculk_catalyst_bloom",
+      "color": 4281222984
+    },
+    {
+      "id": "minecraft:sculk_sensor_tendril_active",
+      "color": 4278259471
+    },
+    {
+      "id": "minecraft:sculk_sensor_tendril_inactive",
+      "color": 4278257673
+    },
+    {
+      "id": "minecraft:sculk_shrieker",
+      "color": 4280561710
+    },
+    {
+      "id": "minecraft:sculk_shrieker_can_summon_inner",
+      "color": 4280172610
+    },
+    {
+      "id": "minecraft:sculk_shrieker_inner",
+      "color": 4280170039
+    },
+    {
+      "id": "minecraft:sculk_vein",
+      "color": 4278526248
+    },
+    {
+      "id": "minecraft:sea_pickle",
+      "color": 4283191841
+    },
+    {
+      "id": "minecraft:short_dry_grass",
+      "color": 4280491284
+    },
+    {
+      "id": "minecraft:short_grass",
+      "color": 4283387727
+    },
+    {
+      "id": "minecraft:shroomlight",
+      "color": 4293956166
+    },
+    {
+      "id": "minecraft:shulker_box",
+      "color": 4287324299
+    },
+    {
+      "id": "minecraft:small_dripleaf",
+      "color": 4278980614
+    },
+    {
+      "id": "minecraft:smithing_table",
+      "color": 4282001450
+    },
+    {
+      "id": "minecraft:smoker",
+      "color": 4284766796
+    },
+    {
+      "id": "minecraft:smooth_basalt",
+      "color": 4282927182
+    },
+    {
+      "id": "minecraft:smooth_stone",
+      "color": 4288585374
+    },
+    {
+      "id": "minecraft:sniffer_egg_not_cracked",
+      "color": 4282657310
+    },
+    {
+      "id": "minecraft:sniffer_egg_not_cracked_east",
+      "color": 4282791460
+    },
+    {
+      "id": "minecraft:sniffer_egg_not_cracked_north",
+      "color": 4283450156
+    },
+    {
+      "id": "minecraft:sniffer_egg_not_cracked_south",
+      "color": 4283515949
+    },
+    {
+      "id": "minecraft:sniffer_egg_not_cracked_west",
+      "color": 4282595878
+    },
+    {
+      "id": "minecraft:sniffer_egg_slightly_cracked",
+      "color": 4282460188
+    },
+    {
+      "id": "minecraft:sniffer_egg_slightly_cracked_east",
+      "color": 4282594083
+    },
+    {
+      "id": "minecraft:sniffer_egg_slightly_cracked_north",
+      "color": 4283318059
+    },
+    {
+      "id": "minecraft:sniffer_egg_slightly_cracked_south",
+      "color": 4283318059
+    },
+    {
+      "id": "minecraft:sniffer_egg_slightly_cracked_west",
+      "color": 4282530086
+    },
+    {
+      "id": "minecraft:sniffer_egg_very_cracked",
+      "color": 4282262811
+    },
+    {
+      "id": "minecraft:sniffer_egg_very_cracked_east",
+      "color": 4282396706
+    },
+    {
+      "id": "minecraft:sniffer_egg_very_cracked_north",
+      "color": 4283054889
+    },
+    {
+      "id": "minecraft:sniffer_egg_very_cracked_south",
+      "color": 4283055145
+    },
+    {
+      "id": "minecraft:sniffer_egg_very_cracked_west",
+      "color": 4282266916
+    },
+    {
+      "id": "minecraft:soul_fire_0",
+      "color": 4280119153
+    },
+    {
+      "id": "minecraft:soul_fire_1",
+      "color": 4280183404
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "color": 4283514418
+    },
+    {
+      "id": "minecraft:soul_soil",
+      "color": 4283119918
+    },
+    {
+      "id": "minecraft:sponge",
+      "color": 4291018826
+    },
+    {
+      "id": "minecraft:spore_blossom",
+      "color": 4284755532
+    },
+    {
+      "id": "minecraft:spore_blossom_base",
+      "color": 4282800159
+    },
+    {
+      "id": "minecraft:spruce_log",
+      "color": 4283644447
+    },
+    {
+      "id": "minecraft:spruce_planks",
+      "color": 4285682736
+    },
+    {
+      "id": "minecraft:stone",
+      "color": 4286414205
+    },
+    {
+      "id": "minecraft:stone_bricks",
+      "color": 4286216570
+    },
+    {
+      "id": "minecraft:stonecutter",
+      "color": 4284768091
+    },
+    {
+      "id": "minecraft:stonecutter_saw",
+      "color": 4282861383
+    },
+    {
+      "id": "minecraft:stripped_acacia_log",
+      "color": 4289354807
+    },
+    {
+      "id": "minecraft:stripped_bamboo_block",
+      "color": 4290422348
+    },
+    {
+      "id": "minecraft:stripped_birch_log",
+      "color": 4290948725
+    },
+    {
+      "id": "minecraft:stripped_cherry_log",
+      "color": 4292516504
+    },
+    {
+      "id": "minecraft:stripped_dark_oak_log",
+      "color": 4282659357
+    },
+    {
+      "id": "minecraft:stripped_jungle_log",
+      "color": 4289232722
+    },
+    {
+      "id": "minecraft:stripped_mangrove_log",
+      "color": 4285673517
+    },
+    {
+      "id": "minecraft:stripped_oak_log",
+      "color": 4289235026
+    },
+    {
+      "id": "minecraft:stripped_pale_oak_log",
+      "color": 4293978342
+    },
+    {
+      "id": "minecraft:stripped_spruce_log",
+      "color": 4285420593
+    },
+    {
+      "id": "minecraft:structure_block",
+      "color": 4283976282
+    },
+    {
+      "id": "minecraft:structure_block_corner",
+      "color": 4282661189
+    },
+    {
+      "id": "minecraft:structure_block_data",
+      "color": 4283384144
+    },
+    {
+      "id": "minecraft:structure_block_load",
+      "color": 4282726726
+    },
+    {
+      "id": "minecraft:structure_block_save",
+      "color": 4283844439
+    },
+    {
+      "id": "minecraft:sugar_cane",
+      "color": 4283525687
+    },
+    {
+      "id": "minecraft:sunflower",
+      "color": 4279507718
+    },
+    {
+      "id": "minecraft:suspicious_gravel_0",
+      "color": 4286676348
+    },
+    {
+      "id": "minecraft:suspicious_gravel_1",
+      "color": 4286610298
+    },
+    {
+      "id": "minecraft:suspicious_gravel_2",
+      "color": 4286478456
+    },
+    {
+      "id": "minecraft:suspicious_gravel_3",
+      "color": 4286347126
+    },
+    {
+      "id": "minecraft:suspicious_sand_0",
+      "color": 4292463775
+    },
+    {
+      "id": "minecraft:suspicious_sand_1",
+      "color": 4292397724
+    },
+    {
+      "id": "minecraft:suspicious_sand_2",
+      "color": 4292265623
+    },
+    {
+      "id": "minecraft:suspicious_sand_3",
+      "color": 4292002193
+    },
+    {
+      "id": "minecraft:sweet_berry_bush_stage0",
+      "color": 4278718987
+    },
+    {
+      "id": "minecraft:sweet_berry_bush_stage1",
+      "color": 4279841567
+    },
+    {
+      "id": "minecraft:sweet_berry_bush_stage2",
+      "color": 4280365599
+    },
+    {
+      "id": "minecraft:sweet_berry_bush_stage3",
+      "color": 4281020704
+    },
+    {
+      "id": "minecraft:tall_dry_grass",
+      "color": 4283582259
+    },
+    {
+      "id": "minecraft:tall_grass",
+      "color": 4282992713
+    },
+    {
+      "id": "minecraft:target",
+      "color": 4293176738
+    },
+    {
+      "id": "minecraft:terracotta",
+      "color": 4288175683
+    },
+    {
+      "id": "minecraft:test_block_accept",
+      "color": 4286824309
+    },
+    {
+      "id": "minecraft:test_block_fail",
+      "color": 4286410922
+    },
+    {
+      "id": "minecraft:test_block_log",
+      "color": 4287606741
+    },
+    {
+      "id": "minecraft:test_block_start",
+      "color": 4290682488
+    },
+    {
+      "id": "minecraft:test_instance_block",
+      "color": 4286543991
+    },
+    {
+      "id": "minecraft:tnt",
+      "color": 4288890943
+    },
+    {
+      "id": "minecraft:tuff",
+      "color": 4285295974
+    },
+    {
+      "id": "minecraft:tuff_bricks",
+      "color": 4284638815
+    },
+    {
+      "id": "minecraft:turtle_egg",
+      "color": 4285953379
+    },
+    {
+      "id": "minecraft:turtle_egg_slightly_cracked",
+      "color": 4285624156
+    },
+    {
+      "id": "minecraft:turtle_egg_very_cracked",
+      "color": 4285294933
+    },
+    {
+      "id": "minecraft:vault",
+      "color": 4281349949
+    },
+    {
+      "id": "minecraft:vault_ejecting",
+      "color": 4281217592
+    },
+    {
+      "id": "minecraft:vault_ejecting_ominous",
+      "color": 4281218875
+    },
+    {
+      "id": "minecraft:vault_ominous",
+      "color": 4281416511
+    },
+    {
+      "id": "minecraft:verdant_froglight",
+      "color": 4292669402
+    },
+    {
+      "id": "minecraft:warped_fungus",
+      "color": 4279112977
+    },
+    {
+      "id": "minecraft:warped_nylium",
+      "color": 4282013776
+    },
+    {
+      "id": "minecraft:warped_planks",
+      "color": 4281034851
+    },
+    {
+      "id": "minecraft:warped_roots",
+      "color": 4278661420
+    },
+    {
+      "id": "minecraft:warped_roots_pot",
+      "color": 4278527266
+    },
+    {
+      "id": "minecraft:warped_wart_block",
+      "color": 4279662457
+    },
+    {
+      "id": "minecraft:weathered_chiseled_copper",
+      "color": 4285044335
+    },
+    {
+      "id": "minecraft:weathered_copper",
+      "color": 4285307246
+    },
+    {
+      "id": "minecraft:weathered_copper_bulb",
+      "color": 4284251747
+    },
+    {
+      "id": "minecraft:weathered_copper_bulb_lit",
+      "color": 4288453986
+    },
+    {
+      "id": "minecraft:weathered_copper_bulb_lit_powered",
+      "color": 4288519009
+    },
+    {
+      "id": "minecraft:weathered_copper_bulb_powered",
+      "color": 4284382562
+    },
+    {
+      "id": "minecraft:weathered_copper_grate",
+      "color": 4283066957
+    },
+    {
+      "id": "minecraft:weathered_cut_copper",
+      "color": 4285370731
+    },
+    {
+      "id": "minecraft:wet_sponge",
+      "color": 4289443142
+    },
+    {
+      "id": "minecraft:wheat_stage0",
+      "color": 4278190848
+    },
+    {
+      "id": "minecraft:wheat_stage1",
+      "color": 4278191872
+    },
+    {
+      "id": "minecraft:wheat_stage2",
+      "color": 4278194433
+    },
+    {
+      "id": "minecraft:wheat_stage3",
+      "color": 4278328579
+    },
+    {
+      "id": "minecraft:wheat_stage4",
+      "color": 4278921477
+    },
+    {
+      "id": "minecraft:wheat_stage5",
+      "color": 4279841799
+    },
+    {
+      "id": "minecraft:wheat_stage6",
+      "color": 4282728722
+    },
+    {
+      "id": "minecraft:wheat_stage7",
+      "color": 4284109351
+    },
+    {
+      "id": "minecraft:white_concrete",
+      "color": 4291810774
+    },
+    {
+      "id": "minecraft:white_concrete_powder",
+      "color": 4292994019
+    },
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "color": 4290565322
+    },
+    {
+      "id": "minecraft:white_terracotta",
+      "color": 4291932833
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "color": 4279245836
+    },
+    {
+      "id": "minecraft:white_wool",
+      "color": 4293520620
+    },
+    {
+      "id": "minecraft:wildflowers",
+      "color": 4281872923
+    },
+    {
+      "id": "minecraft:wither_rose",
+      "color": 4278519299
+    },
+    {
+      "id": "minecraft:yellow_concrete",
+      "color": 4293963541
+    },
+    {
+      "id": "minecraft:yellow_concrete_powder",
+      "color": 4293445430
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "color": 4293574744
+    },
+    {
+      "id": "minecraft:yellow_terracotta",
+      "color": 4290413859
+    },
+    {
+      "id": "minecraft:yellow_wool",
+      "color": 4294493479
+    }
+  ]
+}
